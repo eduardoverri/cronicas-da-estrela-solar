@@ -170,3 +170,22 @@ Style: Luminous sumi-e ink brushstroke arc combined with crisp pixelized energy 
 Background: Solid pure black #000000 (for additive / emission mask workflow).
 Negative prompt: smooth alpha gradient smoke, motion blur, realistic fire photo, soft glow halo, anti-aliased fuzzy edges.
 ```
+
+### 5.6. Prompt 6 — Mockup de Gameplay 2.5D (Referência *Ragnarok Online*)
+```text
+16:9 widescreen gameplay concept screenshot in 2.5D isometric / 3/4 diorama perspective inspired by Ragnarok Online modernized into HD-2D.
+Characters: Crisp expressive 2D pixel-art sprites (Samurai Champloo proportions, Edo-streetwear fusion) standing on a 3D low-poly pixel-textured Solarpunk Neo-Edo environment.
+Scene: [DESCREVER CENA — ex.: praça costeira de Porto Alvorada, combate seamless no Viaduto Costeiro com Técnica Combinada, ou acampamento noturno no Marco da Estrada].
+Lighting & VFX: [DESCREVER CLIMA — ex.: manhã ensolarada, Battle Dimmer com arcos sumi-e HDR e números de dano pixelizados, ou luz pontual quente de fogueira].
+UI/HUD: Compact party status window (top-left), translucent minimap (top-right), quick-skill bar or dialogue box with Samurai Champloo anime portrait and dark-blue/gold holographic frame (or warm wood/parchment UI for campfire).
+Negative prompt: photorealistic 3D characters, generic fantasy armor, blurry HUD text, pure black #000000 shadows on terrain.
+```
+
+### 5.7. Prompt 7 — Mockup de Gameplay na Estrada Real (Referência *Top Gear* SNES)
+```text
+16:9 widescreen gameplay concept screenshot inspired by Top Gear (Super Nintendo / SNES) evolved into vibrant 16-bit HD-2D pixel art.
+Camera: Low rear chase camera directly behind the cobalt-blue convertible Grifo Azul (Modo Estrada, open top, aerobronze gold trim, four protagonists inside with hair and scarves blowing in the wind) speeding down a sweeping curved coastal highway.
+Horizon & Parallax: Expansive multi-layered parallax horizon showcasing Solarpunk Technonature beauty — [DESCREVER HORIZONTE — ex.: turquoise sea with solar sailboats, towering cliffs with waterfalls under viaduct arches, photovoltaic torii gates, or golden-hour sunrise over Red Wind Canyon].
+UI/HUD: Clean retro-solarpunk driving HUD with circular Solar Pocket Watch speedometer, solar mana boost bar, crystal radio widget, optional Eco Solar radar ping, and top route progress bar.
+Negative prompt: front view of car, cramped closed corridor, dark gloomy sky obscuring horizon, photorealistic racing sim UI.
+```

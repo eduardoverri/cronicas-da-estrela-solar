@@ -2,6 +2,7 @@
 
 > **Documento Canônico de Identidade Visual (Bíblia de Direção de Arte)**  
 > **Projeto:** *Crônicas da Estrada Solar* — JRPG 2D/HD-2D Shounen (*Chrono Trigger* + *Final Fantasy XV*)  
+> **Referências de Gameplay:** *Ragnarok Online* (exploração, combate e acampamento 2.5D) & *Top Gear* — Super Nintendo (segmentos na Estrada Real)  
 > **Público-Alvo:** Jovens de 12 a 15 anos — estética vibrante, cinética, legível e emocionalmente acolhedora.  
 > **Referências Técnicas Relacionadas:** [Bíblia do Mundo e Personagens](../../historia/00-biblia-do-mundo-e-personagens.md) | [Pipeline de Arte 3D Retrô, Pixel Art & Shaders](../stack-tecnologica/02-pipeline-arte-retro-3d-e-shaders.md) | [Guia de Produção HD-2D e Prompts](./04-guia-producao-hd2d-e-prompts.md)
 
@@ -124,8 +125,9 @@ Para manter unidade entre os retratos anime, a UI e os sprites HD-2D em `32 PPU`
 A interface de *Crônicas da Estrada Solar* traduz o encontro entre a tradição samurai e a tecnologia solar do presente:
 - **Molduras Holográficas Solares:** Caixas de diálogo, painéis de status e menus usam fundo semitransparente azul-noturno (`#0F172A` a `85%` de opacidade) emoldurado por bordas finas luminosas em **dourado solar (`#FBBF24`)** e **ciano cronal (`#38BDF8`)**, com cantos chanfrados a `45°` que remetem ao painel do *Grifo Azul* e ao *Relógio de Bolso Solar*.
 - **Caligrafia *Sumi-e*:** Títulos de capítulos (*"Capítulo 1: Partida sob o Céu de Alvorada"*), nomes de chefes, alertas de *"Fenda Temporal"* e faixas de **Técnicas Combinadas** surgem sobre um rasgo horizontal de pincelada nanquim preta/dourada com bordas secas orgânicas.
-- **HUD de Combate & Fogueira:**
-  - *Combate:* Barras de HP/Mana Solar em ângulo inclinado (`-8°` a `-12°`), retratos estilo *Samurai Champloo* que reagem a dano/crítico e um medidor circular inspirado no *Relógio de Bolso Solar* para a barra de Sincronia das Técnicas Combinadas.
+- **HUD de Combate, Exploração & Fogueira:**
+  - *Exploração & Combate (Referência Ragnarok Online):* Janela compacta de grupo no canto superior esquerdo (retratos com barras de HP/SP), minimapa translúcido de região no canto superior direito, barra rápida de habilidades (`F1–F8` / atalhos de controle) na base, números de dano pixelizados flutuantes e medidor circular inspirado no *Relógio de Bolso Solar* para a barra de Sincronia das Técnicas Combinadas. Barras de HP/Mana Solar em ângulo inclinado (`-8°` a `-12°`) e retratos estilo *Samurai Champloo* que reagem a dano/crítico.
+  - *Estrada Real (Referência Top Gear — SNES):* Painel retrô-solarpunk limpo nos cantos inferiores e topo, com velocímetro circular estilizado como o *Relógio de Bolso Solar*, medidor de impulso/mana solar (turbo), indicador do *Rádio de Cristal*, mini-radar do *Coração Solar* e barra minimalista de progresso entre marcos da rodovia.
   - *Na Fogueira:* A UI muda para tons quentes de madeira, pergaminho e brasa (`#F59E0B`), exibindo o *Caderno de Receitas* de Téo e as fotos da *Câmera Instantânea* de Lina com moldura branca estilo polaroide retrô.
 
 ---
@@ -148,3 +150,19 @@ Seguindo a pipeline técnica HD-2D (`02-pipeline-arte-retro-3d-e-shaders.md`), o
    - **Triângulo da Estrada *(Kael + Bram + Téo)*:** Círculo de ponteiros congelados no chão + impacto sísmico vertical + corte em "X" cruzando o ar com faíscas pixelizadas.
    - **Disparo Forja-Estrela *(Lina + Bram + Kael)*:** Fênix solar estilizada em pinceladas douradas e laranjas, com penas de pixel em brasa se desfazendo a 12 FPS.
    - **Alvorada dos Quatro Caminhos *(Quarteto — Cap. 9)*:** Emblema luminoso do *Grifo Azul* projetado sob a arena, unindo os 4 feixes cromáticos (azul-ciano, bronze-ouro, laranja-fogo, verde-vento) num corte final que restaura brevemente a luz plena do dia na arena.
+
+---
+
+## 8. Referências Clássicas de Gameplay e Composição de Câmera
+
+Além da estética anime de *Samurai Champloo* e da estrutura narrativa de *Chrono Trigger* e *Final Fantasy XV*, o enquadramento de gameplay e a leitura de tela de *Crônicas da Estrada Solar* apoiam-se em duas referências clássicas complementares:
+
+### 8.1. *Ragnarok Online* (Exploração, Combate & Acampamento 2.5D)
+- **Câmera Diorama 2.5D Isométrica / 3/4:** Sprites 2D pixel-art expressivos e carismáticos (`32 PPU`, pivô `Bottom-Center`) inseridos em cenários 3D *low-poly* com texturas em pixel art, com ângulo de visão inclinado e rotação controlada dentro do cone seguro da câmera.
+- **Leitura de Profundidade & Convivência Social:** Ancoragem firme no solo via *Dual-Quad Shadow Rig*, interação clara com objetos e NPCs no mapa e valorização de poses expressivas de descanso ao redor da fogueira (remetendo ao espírito acolhedor do `/sit` em grupo).
+- **Feedback de Combate:** Números de dano pixelizados flutuantes de leitura imediata, janelas compactas de grupo, minimapa translúcido no canto superior direito e barra rápida de habilidades na base da tela.
+
+### 8.2. *Top Gear* — Super Nintendo (Segmentos na Grande Estrada Real no Grifo Azul)
+- **Câmera Traseira Baixa (*Chase Cam*):** Nos trechos de viagem pela *Rodovia Costeira do Sol* e demais rodovias de Solária, a câmera posiciona-se baixa atrás do **Grifo Azul**, acompanhando o conversível em velocidade ao longo da pista curva.
+- **Horizontes Grandiosos em *Parallax* Multicamadas:** A estrada funciona como linha-guia para evidenciar a beleza do mundo — falésias costeiras, cachoeiras sob arcos de viadutos, portais *torii* fotovoltaicos passando em alta velocidade, mar turquesa com veleiros e amanheceres/pores do sol cinematográficos rumo a cânions e cidades distantes.
+- **HUD Automobilístico Retrô-Solarpunk:** Interface leve que preserva a visão do horizonte, combinando velocímetro inspirado no *Relógio de Bolso Solar*, medidor de impulso/mana solar, módulo do *Rádio de Cristal* e barra de distância até o próximo destino.
