@@ -1,0 +1,224 @@
+{
+  "characters": {
+    "kael": {
+      "id": "kael",
+      "name": "Kael",
+      "fullName": "Kael Valen",
+      "age": 15,
+      "role_pt": "Espadachim Ágil / Príncipe da Estrada",
+      "role_en": "Agile Swordsman / Prince of the Road",
+      "weapon_pt": "Espada Astral (Uchigatana-Tachi Solar)",
+      "weapon_en": "Astral Blade (Solar Uchigatana-Tachi)",
+      "baseStats": {
+        "hp": 165,
+        "mp": 48,
+        "atk": 28,
+        "def": 18,
+        "mag": 22,
+        "spd": 22
+      },
+      "skills": [
+        {
+          "id": "passo_relampago",
+          "name_pt": "Passo Relâmpago",
+          "name_en": "Lightning Step",
+          "mpCost": 8,
+          "type": "DAMAGE",
+          "target": "ENEMY",
+          "element": "LIGHTNING",
+          "power": 1.55,
+          "isMagic": false,
+          "ctbDelay": 0,
+          "description_pt": "Arremessa a Espada Astral e teleporta-se num corte elétrico veloz.",
+          "description_en": "Hurls the Astral Blade and teleports into a swift lightning slash."
+        },
+        {
+          "id": "corte_astral",
+          "name_pt": "Corte Astral",
+          "name_en": "Astral Slash",
+          "mpCost": 6,
+          "type": "DAMAGE",
+          "target": "ENEMY",
+          "element": "SOLAR",
+          "power": 1.35,
+          "isMagic": false,
+          "ctbDelay": 0,
+          "description_pt": "Golpe solar preciso com a lâmina da Espada Astral.",
+          "description_en": "Precise solar strike with the Astral Blade."
+        }
+      ]
+    },
+    "bram": {
+      "id": "bram",
+      "name": "Bram",
+      "fullName": "Bram Rocha",
+      "age": 16,
+      "role_pt": "Linha de Frente / O Escudo Inabalável",
+      "role_en": "Vanguard / The Unyielding Shield",
+      "weapon_pt": "Escudo-Martelo Titã (Kanabō-Tate)",
+      "weapon_en": "Titan Shield-Hammer (Kanabō-Tate)",
+      "baseStats": {
+        "hp": 220,
+        "mp": 36,
+        "atk": 26,
+        "def": 28,
+        "mag": 12,
+        "spd": 15
+      },
+      "skills": [
+        {
+          "id": "guarda_muralha",
+          "name_pt": "Guarda Muralha",
+          "name_en": "Bulwark Guard",
+          "mpCost": 6,
+          "type": "BUFF_GUARD",
+          "target": "SELF",
+          "element": "NONE",
+          "power": 0.35,
+          "isMagic": false,
+          "ctbDelay": 0,
+          "description_pt": "Crava o Escudo-Martelo Titã em modo Tate, elevando a defesa e reduzindo dano.",
+          "description_en": "Plants the Titan Shield-Hammer in Tate stance, boosting defense and mitigating damage."
+        },
+        {
+          "id": "quebra_rocha",
+          "name_pt": "Quebra-Rocha",
+          "name_en": "Rockbreaker",
+          "mpCost": 8,
+          "type": "DAMAGE",
+          "target": "ENEMY",
+          "element": "PHYSICAL",
+          "power": 1.45,
+          "isMagic": false,
+          "ctbDelay": 10,
+          "description_pt": "Impacto sísmico com o martelo de cerco que abala a postura do alvo.",
+          "description_en": "Seismic siege-hammer impact that shakes the target's stance."
+        }
+      ]
+    },
+    "lina": {
+      "id": "lina",
+      "name": "Lina",
+      "fullName": "Lina Faísca",
+      "age": 14,
+      "role_pt": "Engenheira & Artilheira Elemental",
+      "role_en": "Engineer & Elemental Gunner",
+      "weapon_pt": "Chave-Canhão Solar (Ōzutsu-Tanegashima Mecânico)",
+      "weapon_en": "Solar Wrench-Cannon (Mechanical Ōzutsu-Tanegashima)",
+      "baseStats": {
+        "hp": 140,
+        "mp": 60,
+        "atk": 18,
+        "def": 15,
+        "mag": 30,
+        "spd": 19
+      },
+      "skills": [
+        {
+          "id": "feixe_eletrico",
+          "name_pt": "Feixe Elétrico",
+          "name_en": "Electric Beam",
+          "mpCost": 8,
+          "type": "DAMAGE",
+          "target": "ENEMY",
+          "element": "LIGHTNING",
+          "power": 1.45,
+          "isMagic": true,
+          "ctbDelay": 0,
+          "description_pt": "Dispara um feixe elétrico concentrado pela Chave-Canhão Solar.",
+          "description_en": "Fires a concentrated electric beam from the Solar Wrench-Cannon."
+        },
+        {
+          "id": "disparo_solar",
+          "name_pt": "Disparo Solar",
+          "name_en": "Solar Shot",
+          "mpCost": 7,
+          "type": "DAMAGE",
+          "target": "ENEMY",
+          "element": "FIRE",
+          "power": 1.4,
+          "isMagic": true,
+          "ctbDelay": 0,
+          "description_pt": "Projétil térmico de mana solar em alta pressão.",
+          "description_en": "High-pressure thermal solar-mana projectile."
+        },
+        {
+          "id": "reparo_de_emergencia",
+          "name_pt": "Reparo de Emergência",
+          "name_en": "Emergency Repair",
+          "mpCost": 9,
+          "type": "HEAL",
+          "target": "ALLY",
+          "element": "SOLAR",
+          "power": 85,
+          "isMagic": true,
+          "ctbDelay": 0,
+          "description_pt": "Restaura vigor de um aliado com pulso de energia solar.",
+          "description_en": "Restores an ally's vigor with a solar energy pulse."
+        }
+      ]
+    },
+    "teo": {
+      "id": "teo",
+      "name": "Téo",
+      "fullName": "Téo Mistral",
+      "age": 15,
+      "role_pt": "Estrategista & Chef da Fogueira",
+      "role_en": "Strategist & Campfire Chef",
+      "weapon_pt": "Adagas-Pêndulo (Tantō-Kodachi Duplas com Kusari-Pêndulo)",
+      "weapon_en": "Pendulum Daggers (Dual Tantō-Kodachi with Kusari-Pendulum)",
+      "baseStats": {
+        "hp": 148,
+        "mp": 52,
+        "atk": 22,
+        "def": 16,
+        "mag": 24,
+        "spd": 26
+      },
+      "skills": [
+        {
+          "id": "rajada_pendulo",
+          "name_pt": "Rajada Pêndulo",
+          "name_en": "Pendulum Gust",
+          "mpCost": 7,
+          "type": "DAMAGE",
+          "target": "ENEMY",
+          "element": "WIND",
+          "power": 1.2,
+          "isMagic": true,
+          "ctbDelay": 22,
+          "description_pt": "Rajada de vento cortante que atrasa o próximo turno do inimigo.",
+          "description_en": "Cutting wind gust that delays the enemy's next turn."
+        },
+        {
+          "id": "brisa_gelada",
+          "name_pt": "Brisa Gelada",
+          "name_en": "Chilling Breeze",
+          "mpCost": 8,
+          "type": "DAMAGE",
+          "target": "ENEMY",
+          "element": "ICE",
+          "power": 1.25,
+          "isMagic": true,
+          "ctbDelay": 26,
+          "description_pt": "Lâmina de vento gélido que desacelera significativamente o alvo.",
+          "description_en": "Freezing wind slash that significantly slows down the target."
+        },
+        {
+          "id": "nota_revigorante",
+          "name_pt": "Nota Revigorante",
+          "name_en": "Invigorating Note",
+          "mpCost": 8,
+          "type": "HEAL",
+          "target": "ALL_ALLIES",
+          "element": "WIND",
+          "power": 45,
+          "isMagic": true,
+          "ctbDelay": 0,
+          "description_pt": "Ervas aromáticas e brisa suave que recuperam todo o grupo.",
+          "description_en": "Aromatic herbs and a gentle breeze that heal the entire party."
+        }
+      ]
+    }
+  }
+}

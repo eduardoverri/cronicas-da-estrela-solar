@@ -1,0 +1,310 @@
+{
+  "scene1_farewell": [
+    {
+      "speaker_id": "regulo",
+      "speaker": "Rei Régulo",
+      "portrait": "regulo_normal",
+      "is_radio": false,
+      "text": "Bom dia, Kael! O Festival da Partida começou e o Grifo Azul já está pronto nos portões de Porto Alvorada. Pegue este Relógio de Bolso Solar."
+    },
+    {
+      "speaker_id": "regulo",
+      "speaker": "Rei Régulo",
+      "portrait": "regulo_warm",
+      "is_radio": false,
+      "text": "A coroa pode esperar, filho. A estrada ensina o que nenhum trono consegue. Cuidem uns dos outros até o Cânion Vento Rubro."
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_happy",
+      "is_radio": false,
+      "text": "Pode deixar, pai! Eu, Bram, Lina e Téo vamos voltar cheios de histórias para contar."
+    }
+  ],
+  "scene1_engine_stall": [
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_surprised",
+      "is_radio": false,
+      "text": "Ué... o motor de mana solar engasgou bem na subida da Rodovia Costeira do Sol!"
+    },
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_comic",
+      "is_radio": false,
+      "text": "Eu avisei que você esqueceu de aquecer a bobina, Alteza Dorminhoca!"
+    },
+    {
+      "speaker_id": "bram",
+      "speaker": "Bram",
+      "portrait": "bram_happy",
+      "is_radio": false,
+      "text": "Menos bronca e mais braço!"
+    },
+    {
+      "speaker_id": "teo",
+      "speaker": "Téo",
+      "portrait": "teo_dry",
+      "is_radio": false,
+      "text": "A Oficina do Mestre Dario fica logo acima da colina. Acho que nosso treino matinal acaba de começar."
+    }
+  ],
+  "scene1_push_barks": [
+    {
+      "speaker_id": "bram",
+      "speaker": "Bram",
+      "portrait": "bram_happy",
+      "is_radio": false,
+      "text": "Menos bronca e mais braço!"
+    },
+    {
+      "speaker_id": "teo",
+      "speaker": "Téo",
+      "portrait": "teo_dry",
+      "is_radio": false,
+      "text": "Se a velocidade de cruzeiro cair mais um pouco, até as gaivotas vão nos ultrapassar."
+    },
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_happy",
+      "is_radio": false,
+      "text": "Aguenta firme, Grifo Azul! Falta pouco até a garagem do vovô!"
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_happy",
+      "is_radio": false,
+      "text": "Vamos lá, pessoal! Todo mundo no mesmo ritmo!"
+    }
+  ],
+  "workshop_arrival": [
+    {
+      "speaker_id": "dario",
+      "speaker": "Mestre Dario",
+      "portrait": "dario_warm",
+      "is_radio": false,
+      "text": "Ora, ora! Chegaram empurrando essa belezura azul pela ladeira? Deixem que eu dou um jeito no radiador solar enquanto vocês recuperam o fôlego."
+    },
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_happy",
+      "is_radio": false,
+      "text": "Valeu, vovô! Ei, pessoal, enquanto ele ajusta a bobina, podemos dar uma olhada pela oficina!"
+    }
+  ],
+  "sq1_chest_discovery": [
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_curious",
+      "is_radio": false,
+      "text": "Ei, vovô! O que é este baú de ferro trancado com um encaixe luminoso aqui no fundo da garagem?"
+    },
+    {
+      "speaker_id": "dario",
+      "speaker": "Mestre Dario",
+      "portrait": "dario_warm",
+      "is_radio": false,
+      "text": "Haha, você tem olho de águia mesmo, Lina! A antiga Chave-Vela de Cristal que abre essa tranca foi levada anos atrás por um caranguejo gigante lá para a Praia dos Rochedos."
+    },
+    {
+      "speaker_id": "bram",
+      "speaker": "Bram",
+      "portrait": "bram_determined",
+      "is_radio": false,
+      "text": "Se um caranguejo roubou a chave, a gente vai lá buscar! Só precisamos tomar cuidado com o ritmo das marés nos recifes."
+    }
+  ],
+  "sq1_crab_encounter": [
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_excited",
+      "is_radio": false,
+      "text": "Olhem! Três Caranguejos-Blindados bloqueando a gruta! E o maior deles está com a Chave-Vela de Cristal brilhando presa na pinça!"
+    },
+    {
+      "speaker_id": "bram",
+      "speaker": "Bram",
+      "portrait": "bram_determined",
+      "is_radio": false,
+      "text": "Eu seguro o golpe dele com o Escudo-Martelo Titã! Kael, prepara o Passo Relâmpago!"
+    }
+  ],
+  "sq1_chest_opened": [
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_excited",
+      "is_radio": false,
+      "text": "Abriu! Olhem só: tem o primeiro pistão artesanal do Grifo Azul, um Rádio de Cristal Clássico e... uma fotografia amarelada!"
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_surprised",
+      "is_radio": false,
+      "text": "Esse na foto ao lado do chassi inacabado... é o meu pai jovem, coberto de graxa até o nariz?!"
+    },
+    {
+      "speaker_id": "dario",
+      "speaker": "Mestre Dario",
+      "portrait": "dario_warm",
+      "is_radio": false,
+      "text": "Seu pai apertou cada parafuso comigo. Ele dizia que nenhum príncipe aprende a amar Solária trancado num salão."
+    },
+    {
+      "speaker_id": "dario",
+      "speaker": "Mestre Dario",
+      "portrait": "dario_warm",
+      "is_radio": false,
+      "text": "Fiquem com o Rádio de Cristal Clássico para o Grifo Azul — e Lina, leve estas Luvas da Oficina Real. Foram feitas para mãos que constroem o amanhã!"
+    }
+  ],
+  "scene2_sky_cracked": [
+    {
+      "speaker_id": "dario",
+      "speaker": "Mestre Dario",
+      "portrait": "dario_shocked",
+      "is_radio": false,
+      "text": "Mas o que foi esse tremor?! Olhem para o horizonte sobre Porto Alvorada!"
+    },
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_shocked",
+      "is_radio": false,
+      "text": "São navios voadores negros do Império de Cinza! Um feixe escuro acabou de partir a luz do Coração Solar ao meio... e deixou cicatrizes brilhantes no céu!"
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_emotional",
+      "is_radio": false,
+      "text": "Meu pai!"
+    },
+    {
+      "speaker_id": "regulo",
+      "speaker": "Rei Régulo",
+      "portrait": "regulo_radio",
+      "is_radio": true,
+      "text": "Kael, não volte! O Chanceler Vesper roubou metade do Coração Solar! Siga para o Cânion Vento Rubro com o relógio... encontre a força dos antigos antes do Império!"
+    },
+    {
+      "speaker_id": "bram",
+      "speaker": "Bram",
+      "portrait": "bram_determined",
+      "is_radio": false,
+      "text": "A grande ponte para a capital desabou nas explosões... Só nos resta abrir caminho pela estrada à frente!"
+    }
+  ],
+  "scene3_viaduct_intro": [
+    {
+      "speaker_id": "nyx",
+      "speaker": "Capitã Nyx",
+      "portrait": "nyx_cold",
+      "is_radio": true,
+      "text": "Entreguem o príncipe e o Relógio de Bolso Solar, e ninguém se machuca."
+    },
+    {
+      "speaker_id": "teo",
+      "speaker": "Téo",
+      "portrait": "teo_determined",
+      "is_radio": false,
+      "text": "Acabei de descobrir a receita para passar por cima dessa lata!"
+    },
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_determined",
+      "is_radio": false,
+      "text": "Cuidado com a blindagem frontal desse Blindado Imperial MK-I! Ataques comuns quase não arranham o casco — precisamos carregar nossa Sincronia!"
+    }
+  ],
+  "scene3_bram_ramp_cue": [
+    {
+      "speaker_id": "bram",
+      "speaker": "Bram",
+      "portrait": "bram_determined",
+      "is_radio": false,
+      "text": "Agora, Kael! Sobe!"
+    }
+  ],
+  "scene3_viaduct_victory": [
+    {
+      "speaker_id": "nyx",
+      "speaker": "Capitã Nyx",
+      "portrait": "nyx_cold",
+      "is_radio": true,
+      "text": "Impossível... partiram a blindagem frontal ao meio! Tropas, recuar por ora. Essa estrada ainda não acabou, príncipe."
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_determined",
+      "is_radio": false,
+      "text": "Boa, Bram! Todos para o Grifo Azul — vamos cruzar o Viaduto Costeiro antes que cheguem reforços!"
+    }
+  ],
+  "scene4_campfire_cook": [
+    {
+      "speaker_id": "teo",
+      "speaker": "Téo",
+      "portrait": "teo_warm",
+      "is_radio": false,
+      "text": "O fogo do Marco da Estrada está firme. Nada como um Ensopado Dourado da Estrada bem quente para recuperar o ânimo depois do viaduto."
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_sad",
+      "is_radio": false,
+      "text": "Eu devia estar lá com ele"
+    }
+  ],
+  "scene4_campfire_oath": [
+    {
+      "speaker_id": "bram",
+      "speaker": "Bram",
+      "portrait": "bram_warm",
+      "is_radio": false,
+      "text": "Seu pai confiou você a nós. Rei nenhum caminha sozinho nesta estrada, irmão. Onde você for, vamos juntos."
+    },
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_happy",
+      "is_radio": false,
+      "text": "Click! Prontinho — essa foto instantânea vai guardar o nosso juramento sob as estrelas para sempre!"
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_warm",
+      "is_radio": false,
+      "text": "Obrigado, pessoal. De verdade. Agora sim... esse ensopado está ótimo, Téo!"
+    }
+  ],
+  "scene5_dawn_hook": [
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_excited",
+      "is_radio": false,
+      "text": "Ei, acordem! O radar que improvisei no painel do Grifo Azul está apitando — captei o eco luminoso do Coração Solar lá nos penhascos do Cânion Vento Rubro!"
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_determined",
+      "is_radio": false,
+      "text": "Então é hora de acelerar! Segurem firme — a estrada até o Cânion Vento Rubro nos espera!"
+    }
+  ]
+}

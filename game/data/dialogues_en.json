@@ -1,0 +1,310 @@
+{
+  "scene1_farewell": [
+    {
+      "speaker_id": "regulo",
+      "speaker": "King Regulus",
+      "portrait": "regulo_normal",
+      "is_radio": false,
+      "text": "Good morning, Kael! The Departure Festival has begun and the Blue Griffin is ready at the gates of Dawn Harbor. Take this Solar Pocket Watch."
+    },
+    {
+      "speaker_id": "regulo",
+      "speaker": "King Regulus",
+      "portrait": "regulo_warm",
+      "is_radio": false,
+      "text": "The crown can wait, son. The road teaches what no throne ever could. Look out for one another all the way to Redwind Canyon."
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_happy",
+      "is_radio": false,
+      "text": "Count on us, Dad! Bram, Lina, Teo and I will come back with plenty of stories to tell."
+    }
+  ],
+  "scene1_engine_stall": [
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_surprised",
+      "is_radio": false,
+      "text": "Whoa... the solar mana engine just sputtered right on the Suncoast Highway climb!"
+    },
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_comic",
+      "is_radio": false,
+      "text": "I told you that you forgot to warm up the coil, Sleepy Highness!"
+    },
+    {
+      "speaker_id": "bram",
+      "speaker": "Bram",
+      "portrait": "bram_happy",
+      "is_radio": false,
+      "text": "Less scolding and more muscle!"
+    },
+    {
+      "speaker_id": "teo",
+      "speaker": "Teo",
+      "portrait": "teo_dry",
+      "is_radio": false,
+      "text": "Master Dario's workshop is just up the hill. Looks like our morning workout just started."
+    }
+  ],
+  "scene1_push_barks": [
+    {
+      "speaker_id": "bram",
+      "speaker": "Bram",
+      "portrait": "bram_happy",
+      "is_radio": false,
+      "text": "Less scolding and more muscle!"
+    },
+    {
+      "speaker_id": "teo",
+      "speaker": "Teo",
+      "portrait": "teo_dry",
+      "is_radio": false,
+      "text": "If our cruising speed drops any further, even the seagulls will pass us."
+    },
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_happy",
+      "is_radio": false,
+      "text": "Hang in there, Blue Griffin! Grandpa's garage is right ahead!"
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_happy",
+      "is_radio": false,
+      "text": "Come on, everyone! Push together on the same beat!"
+    }
+  ],
+  "workshop_arrival": [
+    {
+      "speaker_id": "dario",
+      "speaker": "Master Dario",
+      "portrait": "dario_warm",
+      "is_radio": false,
+      "text": "Well, well! Did you push this cobalt beauty all the way up the hill? Let me tune up the solar radiator while you catch your breath."
+    },
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_happy",
+      "is_radio": false,
+      "text": "Thanks, Grandpa! Hey everyone, while he adjusts the coil, let's look around the workshop!"
+    }
+  ],
+  "sq1_chest_discovery": [
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_curious",
+      "is_radio": false,
+      "text": "Hey, Grandpa! What's this iron chest locked with a glowing socket in the back of the garage?"
+    },
+    {
+      "speaker_id": "dario",
+      "speaker": "Master Dario",
+      "portrait": "dario_warm",
+      "is_radio": false,
+      "text": "Haha, sharp eyes as always, Lina! The ancient Crystal Spark-Key that opens it was carried off years ago by a giant crab to Rocky Beach."
+    },
+    {
+      "speaker_id": "bram",
+      "speaker": "Bram",
+      "portrait": "bram_determined",
+      "is_radio": false,
+      "text": "If a crab took the key, we'll go get it back! Just watch the rhythm of the tides on the reefs."
+    }
+  ],
+  "sq1_crab_encounter": [
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_excited",
+      "is_radio": false,
+      "text": "Look! Three Armored Crabs blocking the cave! And the biggest one has the Crystal Spark-Key gleaming in its pincer!"
+    },
+    {
+      "speaker_id": "bram",
+      "speaker": "Bram",
+      "portrait": "bram_determined",
+      "is_radio": false,
+      "text": "I'll block its strike with the Titan Shield-Hammer! Kael, ready Lightning Step!"
+    }
+  ],
+  "sq1_chest_opened": [
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_excited",
+      "is_radio": false,
+      "text": "It opened! Look: the Blue Griffin's first handmade piston, a Classic Crystal Radio, and... a yellowed photograph!"
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_surprised",
+      "is_radio": false,
+      "text": "That person next to the unfinished chassis... is that my dad as a young man, covered in grease up to his nose?!"
+    },
+    {
+      "speaker_id": "dario",
+      "speaker": "Master Dario",
+      "portrait": "dario_warm",
+      "is_radio": false,
+      "text": "Your father tightened every bolt with me. He used to say no prince learns to love Solaria locked inside a hall."
+    },
+    {
+      "speaker_id": "dario",
+      "speaker": "Master Dario",
+      "portrait": "dario_warm",
+      "is_radio": false,
+      "text": "Take the Classic Crystal Radio for the Blue Griffin — and Lina, take these Royal Workshop Gloves. They were made for hands that build tomorrow!"
+    }
+  ],
+  "scene2_sky_cracked": [
+    {
+      "speaker_id": "dario",
+      "speaker": "Master Dario",
+      "portrait": "dario_shocked",
+      "is_radio": false,
+      "text": "What was that tremor?! Look at the horizon over Dawn Harbor!"
+    },
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_shocked",
+      "is_radio": false,
+      "text": "Black airships of the Ash Empire! A dark beam just split the Solar Heart's light in half... and tore glowing scars across the sky!"
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_emotional",
+      "is_radio": false,
+      "text": "My father!"
+    },
+    {
+      "speaker_id": "regulo",
+      "speaker": "King Regulus",
+      "portrait": "regulo_radio",
+      "is_radio": true,
+      "text": "Kael, do not turn back! Chancellor Vesper stole half of the Solar Heart! Head to Redwind Canyon with the watch... find the strength of the ancients before the Empire!"
+    },
+    {
+      "speaker_id": "bram",
+      "speaker": "Bram",
+      "portrait": "bram_determined",
+      "is_radio": false,
+      "text": "The great bridge back to the capital collapsed in the blasts... Our only way is forward down the road!"
+    }
+  ],
+  "scene3_viaduct_intro": [
+    {
+      "speaker_id": "nyx",
+      "speaker": "Captain Nyx",
+      "portrait": "nyx_cold",
+      "is_radio": true,
+      "text": "Hand over the prince and the Solar Pocket Watch, and nobody gets hurt."
+    },
+    {
+      "speaker_id": "teo",
+      "speaker": "Teo",
+      "portrait": "teo_determined",
+      "is_radio": false,
+      "text": "I just figured out the recipe to roll right over this tin can!"
+    },
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_determined",
+      "is_radio": false,
+      "text": "Watch out for the Imperial Ironclad MK-I's frontal armor! Regular hits barely scratch it — we need to charge our Sync gauge!"
+    }
+  ],
+  "scene3_bram_ramp_cue": [
+    {
+      "speaker_id": "bram",
+      "speaker": "Bram",
+      "portrait": "bram_determined",
+      "is_radio": false,
+      "text": "Now, Kael! Get up here!"
+    }
+  ],
+  "scene3_viaduct_victory": [
+    {
+      "speaker_id": "nyx",
+      "speaker": "Captain Nyx",
+      "portrait": "nyx_cold",
+      "is_radio": true,
+      "text": "Impossible... they sliced the frontal armor in half! Troops, fall back for now. This road isn't over yet, prince."
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_determined",
+      "is_radio": false,
+      "text": "Nice one, Bram! Everyone into the Blue Griffin — let's cross the Coastal Viaduct before reinforcements arrive!"
+    }
+  ],
+  "scene4_campfire_cook": [
+    {
+      "speaker_id": "teo",
+      "speaker": "Teo",
+      "portrait": "teo_warm",
+      "is_radio": false,
+      "text": "The Roadmarker fire is steady. Nothing like a hot bowl of Golden Road Stew to lift our spirits after the viaduct."
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_sad",
+      "is_radio": false,
+      "text": "I should have been there with him"
+    }
+  ],
+  "scene4_campfire_oath": [
+    {
+      "speaker_id": "bram",
+      "speaker": "Bram",
+      "portrait": "bram_warm",
+      "is_radio": false,
+      "text": "Your father trusted you to us. No king walks this road alone, brother. Wherever you go, we go together."
+    },
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_happy",
+      "is_radio": false,
+      "text": "Click! There — this instant photo will preserve our oath under the stars forever!"
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_warm",
+      "is_radio": false,
+      "text": "Thank you, guys. Truly. Now then... this stew is amazing, Teo!"
+    }
+  ],
+  "scene5_dawn_hook": [
+    {
+      "speaker_id": "lina",
+      "speaker": "Lina",
+      "portrait": "lina_excited",
+      "is_radio": false,
+      "text": "Hey, wake up! The radar I rigged on the Blue Griffin's dash is beeping — I'm picking up a bright echo of the Solar Heart from the cliffs of Redwind Canyon!"
+    },
+    {
+      "speaker_id": "kael",
+      "speaker": "Kael",
+      "portrait": "kael_determined",
+      "is_radio": false,
+      "text": "Then it's time to floor it! Hold tight — the road to Redwind Canyon awaits!"
+    }
+  ]
+}

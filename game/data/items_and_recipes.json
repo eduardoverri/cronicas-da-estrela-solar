@@ -1,0 +1,92 @@
+{
+  "items": {
+    "tonico_solar": {
+      "id": "tonico_solar",
+      "type": "CONSUMABLE",
+      "name_pt": "Tônico Solar",
+      "name_en": "Solar Tonic",
+      "target": "ALLY",
+      "healHp": 95,
+      "healMp": 0,
+      "revive": false,
+      "description_pt": "Recupera 95 de HP de um aliado.",
+      "description_en": "Restores 95 HP to one ally."
+    },
+    "biscoito_da_estrada": {
+      "id": "biscoito_da_estrada",
+      "type": "CONSUMABLE",
+      "name_pt": "Biscoito da Estrada",
+      "name_en": "Road Biscuit",
+      "target": "ALL_ALLIES",
+      "healHp": 55,
+      "healMp": 0,
+      "revive": true,
+      "description_pt": "Recupera 55 de HP de todo o grupo e reanima aliados caídos.",
+      "description_en": "Restores 55 HP to the entire party and revives fallen allies."
+    },
+    "eter_de_cristal": {
+      "id": "eter_de_cristal",
+      "type": "CONSUMABLE",
+      "name_pt": "Éter de Cristal",
+      "name_en": "Crystal Ether",
+      "target": "ALLY",
+      "healHp": 0,
+      "healMp": 30,
+      "revive": false,
+      "description_pt": "Recupera 30 de MP de um aliado.",
+      "description_en": "Restores 30 MP to one ally."
+    },
+    "relogio_de_bolso_solar": {
+      "id": "relogio_de_bolso_solar",
+      "type": "KEY_ITEM",
+      "name_pt": "Relógio de Bolso Solar",
+      "name_en": "Solar Pocket Watch",
+      "description_pt": "Presente do Rei Régulo para Kael no Festival da Partida.",
+      "description_en": "Gift from King Regulus to Kael at the Departure Festival."
+    },
+    "chave_vela_de_cristal": {
+      "id": "chave_vela_de_cristal",
+      "type": "KEY_ITEM",
+      "name_pt": "Chave-Vela de Cristal",
+      "name_en": "Crystal Spark-Key",
+      "description_pt": "Antiga chave luminosa recuperada dos Caranguejos-Blindados na Praia dos Rochedos.",
+      "description_en": "Ancient luminous key recovered from the Armored Crabs at Rocky Beach."
+    },
+    "radio_cristal_classico": {
+      "id": "radio_cristal_classico",
+      "type": "KEY_ITEM",
+      "name_pt": "Rádio de Cristal Clássico",
+      "name_en": "Classic Crystal Radio",
+      "description_pt": "Melhoria para o Grifo Azul que habilita faixas clássicas da Estrada Real.",
+      "description_en": "Upgrade for the Blue Griffin unlocking classic Royal Road tracks."
+    },
+    "luvas_da_oficina_real": {
+      "id": "luvas_da_oficina_real",
+      "type": "ACCESSORY",
+      "equipFor": "lina",
+      "name_pt": "Luvas da Oficina Real",
+      "name_en": "Royal Workshop Gloves",
+      "statBonuses": {
+        "mag": 6,
+        "atk": 3
+      },
+      "description_pt": "Luvas reforçadas da oficina do Mestre Dario (+6 MAG, +3 ATK).",
+      "description_en": "Reinforced gloves from Master Dario's workshop (+6 MAG, +3 ATK)."
+    }
+  },
+  "recipes": {
+    "ensopado_dourado_da_estrada": {
+      "id": "ensopado_dourado_da_estrada",
+      "name_pt": "Ensopado Dourado da Estrada",
+      "name_en": "Golden Road Stew",
+      "chef": "teo",
+      "description_pt": "Cura 100% HP/MP do grupo e concede +25 HP Máx e +15% DEF por 5 batalhas.",
+      "description_en": "Heals 100% party HP/MP and grants +25 Max HP and +15% DEF for 5 battles.",
+      "buff": {
+        "maxHpFlat": 25,
+        "defPct": 0.15,
+        "remainingBattles": 5
+      }
+    }
+  }
+}

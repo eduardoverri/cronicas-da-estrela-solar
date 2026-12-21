@@ -1,0 +1,112 @@
+{
+  "enemies": {
+    "caranguejo_blindado": {
+      "id": "caranguejo_blindado",
+      "name_pt": "Caranguejo-Blindado",
+      "name_en": "Armored Crab",
+      "hp": 130,
+      "atk": 17,
+      "def": 12,
+      "spd": 14,
+      "scale": 1.0,
+      "isBoss": false,
+      "frontalArmorMitigation": 1.0,
+      "weaknesses": {
+        "LIGHTNING": 1.3
+      },
+      "skills": [
+        {
+          "id": "golpe_de_pinca",
+          "name_pt": "Golpe de Pinça",
+          "name_en": "Pincer Strike",
+          "target": "ALLY",
+          "element": "PHYSICAL",
+          "power": 1.0
+        },
+        {
+          "id": "jato_de_espuma_salgada",
+          "name_pt": "Jato de Espuma Salgada",
+          "name_en": "Salt Foam Jet",
+          "target": "ALLY",
+          "element": "WATER",
+          "power": 1.15
+        }
+      ]
+    },
+    "caranguejo_blindado_lider": {
+      "id": "caranguejo_blindado_lider",
+      "name_pt": "Caranguejo-Blindado Maior",
+      "name_en": "Giant Armored Crab",
+      "hp": 225,
+      "atk": 21,
+      "def": 15,
+      "spd": 16,
+      "scale": 1.25,
+      "isBoss": false,
+      "keyItemDrop": "chave_vela_de_cristal",
+      "frontalArmorMitigation": 1.0,
+      "weaknesses": {
+        "LIGHTNING": 1.35
+      },
+      "skills": [
+        {
+          "id": "pinca_reluzente",
+          "name_pt": "Pinça Reluzente",
+          "name_en": "Gleaming Pincer",
+          "target": "ALLY",
+          "element": "PHYSICAL",
+          "power": 1.15
+        },
+        {
+          "id": "onda_dos_recifes",
+          "name_pt": "Onda dos Recifes",
+          "name_en": "Reef Surge",
+          "target": "ALL_ALLIES",
+          "element": "WATER",
+          "power": 0.85
+        }
+      ]
+    },
+    "blindado_imperial_mk1": {
+      "id": "blindado_imperial_mk1",
+      "name_pt": "Blindado Imperial MK-I",
+      "name_en": "Imperial Ironclad MK-I",
+      "hp": 660,
+      "atk": 28,
+      "def": 24,
+      "spd": 17,
+      "scale": 1.5,
+      "isBoss": true,
+      "frontalArmorMitigation": 0.45,
+      "weaknesses": {
+        "LIGHTNING": 1.45
+      },
+      "skills": [
+        {
+          "id": "salva_de_misseis",
+          "name_pt": "Salva de Mísseis",
+          "name_en": "Missile Salvo",
+          "target": "ALL_ALLIES",
+          "element": "FIRE",
+          "power": 0.85
+        },
+        {
+          "id": "investida_blindada",
+          "name_pt": "Investida Blindada",
+          "name_en": "Armored Charge",
+          "target": "ALLY",
+          "element": "PHYSICAL",
+          "power": 1.25
+        },
+        {
+          "id": "pressurizar_blindagem",
+          "name_pt": "Pressurizar Blindagem",
+          "name_en": "Pressurize Armor",
+          "target": "SELF",
+          "element": "NONE",
+          "power": 0.25
+        }
+      ]
+    }
+  }
+}
