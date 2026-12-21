@@ -1,0 +1,53 @@
+# Identidade Visual — Crônicas da Estrada Solar
+
+> **Pacote Canônico de Arte, Personagens, Armas Samurai & Ambientação**  
+> **Base Narrativa:** [Bíblia do Mundo e Personagens](../../historia/00-biblia-do-mundo-e-personagens.md)  
+> **Pipeline Técnica:** [Pipeline de Arte 3D Retrô, Pixel Art & Shaders (HD-2D / 32 PPU)](../stack-tecnologica/02-pipeline-arte-retro-3d-e-shaders.md)
+
+---
+
+## Os Três Pilares da Identidade Visual
+
+1. **Personagens no Estilo *Samurai Champloo*:** Silhuetas angulares e cinéticas, fusão anacrônica de vestuário Edo japonês (*haori*, *hakama*, *obi*, *dō*, *waraji*) com *streetwear* e peças utilitárias de oficina/estrada, expressividade shounen e traço marcante com acentos de tinta *sumi-e* e *cel-shading* de alto contraste.
+2. **Ambientação Tecnonatureza Solarpunk:** Alta tecnologia e natureza exuberante coexistem simultaneamente em cada cena — rodovias elevadas de *aerobronze*, torres solares neo-Edo, pilares *torii* fotovoltaicos e turbinas hidro-cronais entrelaçados a florestas esmeraldas, cachoeiras, bambuzais e a colossal **Árvore-Farol** através das três eras de **Solária**.
+3. **Arsenal 100% Baseado em Armas Samurai:** Todas as armas dos quatro protagonistas nascem de tipologias clássicas japonesas reinterpretadas pela engenharia solar e cronal, preservando integralmente os nomes canônicos da Bíblia.
+
+---
+
+## Quarteto Principal & Armas Samurai (`32 PPU`)
+
+| Personagem | Idade | Papel | Altura (`32 PPU`) | Arma Canônica | Base Samurai |
+| :--- | :---: | :--- | :---: | :--- | :--- |
+| **Kael Valen** | 15 | Príncipe da Estrada | `1,60 m` (`51 px`) | **Espada Astral** | *Uchigatana / Tachi Solar* com *tsuba* do Relógio Solar e *hamon* emissivo |
+| **Bram Rocha** | 16 | Escudo Inabalável | `1,69 m` (`54 px`) | **Escudo-Martelo Titã** | *Kanabō-Tate* (clava *Kanabō/Ōtsuchi* + placas dobráveis de escudo *Tate*) |
+| **Lina Faísca** | 14 | Mecânica do Tempo | `1,50 m` (`48 px`) | **Chave-Canhão Solar** | *Ōzutsu / Tanegashima Mecânico* com garra-chave articulada (*kagi*) |
+| **Téo Mistral** | 15 | Estrategista & Chef | `1,59 m` (`51 px`) | **Adagas-Pêndulo** | *Tantō / Kodachi Duplas* com contrapesos de pêndulo em correntes *kusari* |
+
+---
+
+## As Três Eras de Tecnonatureza
+
+- **Passado Ancestral (Ano 400 — Era dos Forjadores):** Selva esmeralda intocada integrada a forjas brancas de *aerobronze*, aquedutos e totens *torii* rúnicos (*Floresta Esmeralda*, *Bosque da Árvore-Mãe*, *Cidadela-Forja de Solis*).
+- **Presente Solar (Ano 1000 — Era das Estradas):** Auge da tecnonatureza solarpunk — rodovias costeiras de *aerobronze*, pontes vivas da **Árvore-Farol** e oficinas abertas em contraste direto com o brutalismo industrial do **Império de Cinza** (*Porto Alvorada*, *Cânion Vento Rubro*, *Represa Relógio*, *Torre do Eclipse*).
+- **Futuro Silencioso (Ano 1400 — Era das Cinzas):** Megastruturas congeladas sob neve de cinzas e o renascimento orgânico bioluminescente ao redor do abrigo **Domo-Farol Esperança**.
+
+---
+
+## Índice de Documentos
+
+1. [**01 — Direção de Arte e Estilo**](./01-direcao-de-arte-e-estilo.md) — Pilares estéticos, gramática de formas, paleta mestre (hex), regras de traço/*sumi-e*, direção de UI/HUD e VFX de Técnicas Combinadas.
+2. [**02 — Personagens, Armas Samurai & Veículos**](./02-personagens-e-armas-samurai.md) — Fichas completas do quarteto, **Grifo Azul** (3 fases), **Sombra-Veloz**, **Chanceler Vesper**, **Capitã Nyx**, **Cronófago**, aliados-chave e tabela comparativa `32 PPU`.
+3. [**03 — Ambientação: Tecnologia e Natureza**](./03-ambientacao-tecnologia-e-natureza.md) — Tecnonatureza Solarpunk nas 3 eras + *Pico da Eternidade* + *Marcos da Estrada*, *Color Scripts*, iluminação, materiais PBR/ORM e catálogo modular `32 PPU`.
+4. [**04 — Guia de Produção HD-2D e Prompts**](./04-guia-producao-hd2d-e-prompts.md) — Especificações de *spritesheets* (`64×64 px`, `Bottom-Center`, *Dual-Quad Shadow*), retratos de diálogo, mapas `Emission`/`Normal`, checklist de QA e biblioteca de prompts.
+
+---
+
+## Galeria de Concept Arts Oficiais
+
+| Arte Conceitual | Descrição |
+| :--- | :--- |
+| ![Quarteto estilo Samurai Champloo](./assets/01-quarteto-samurai-champloo.png) | [**01 — Quarteto Principal (Samurai Champloo)**](./assets/01-quarteto-samurai-champloo.png) — Lineup completo de **Kael**, **Bram**, **Lina** e **Téo** em traje Edo-streetwear com suas armas samurai. |
+| ![Concept Sheet das Armas Samurai](./assets/02-armas-samurai-sheet.png) | [**02 — Arsenal Samurai**](./assets/02-armas-samurai-sheet.png) — *Uchigatana Astral*, *Kanabō-Tate*, *Ōzutsu Chave-Canhão Solar* e *Tantō Duplas com Pêndulos*. |
+| ![Porto Alvorada Tecnonatureza](./assets/03-porto-alvorada-tecnonatureza.png) | [**03 — Porto Alvorada & Rodovia Costeira (Ano 1000)**](./assets/03-porto-alvorada-tecnonatureza.png) — Coexistência de arquitetura neo-Edo solar, viadutos de cristal, cachoeiras, floresta e o **Grifo Azul**. |
+| ![As Três Eras de Solária](./assets/04-tres-eras-solaria.png) | [**04 — Tríptico das Três Eras**](./assets/04-tres-eras-solaria.png) — Comparação visual entre Ano 400, Ano 1000 e Ano 1400 ancorada pela **Árvore-Farol**. |
+| ![Antagonistas e Grifo Azul](./assets/05-antagonistas-e-grifo-azul.png) | [**05 — Antagonistas & Grifo Azul**](./assets/05-antagonistas-e-grifo-azul.png) — **Capitã Nyx** (*nodachi* + *Sombra-Veloz*), **Chanceler Vesper** (*Shakujō-Naginata*) e o **Grifo Azul** com asas de *aerobronze*. |

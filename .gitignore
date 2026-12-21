@@ -1,0 +1,16 @@
+# Godot 4+ ignores
+game/.godot/
+.godot/
+*.import
+export_presets.cfg.bak
+
+# Builds & exported binaries (keep source clean; export output in build/)
+build/
+*.pck
+
+# Local tools & OS caches
+.tools/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
