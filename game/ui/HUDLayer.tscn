@@ -1,0 +1,173 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://ui/party_window.gd" id="1_party"]
+[ext_resource type="Script" path="res://ui/minimap_widget.gd" id="2_minimap"]
+[ext_resource type="Script" path="res://ui/dialogue_box.gd" id="3_dialogue"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hint"]
+bg_color = Color(0.075, 0.133, 0.227, 0.82)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.788, 0.643, 0.365, 0.85)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+
+[node name="HUDLayer" type="CanvasLayer"]
+layer = 10
+
+[node name="HUDRoot" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PartyWindow" type="PanelContainer" parent="HUDRoot"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 336.0
+offset_bottom = 280.0
+mouse_filter = 2
+script = ExtResource("1_party")
+
+[node name="MarginContainer" type="MarginContainer" parent="HUDRoot/PartyWindow"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="RowsContainer" type="VBoxContainer" parent="HUDRoot/PartyWindow/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="MinimapWidget" type="PanelContainer" parent="HUDRoot"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -244.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = 244.0
+grow_horizontal = 0
+mouse_filter = 2
+script = ExtResource("2_minimap")
+
+[node name="MarginContainer" type="MarginContainer" parent="HUDRoot/MinimapWidget"]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="MapCanvas" type="Control" parent="HUDRoot/MinimapWidget/MarginContainer"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="ControlsHint" type="PanelContainer" parent="HUDRoot"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = -56.0
+offset_right = 560.0
+offset_bottom = -20.0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hint")
+
+[node name="Label" type="Label" parent="HUDRoot/ControlsHint"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.94, 0.98, 0.95)
+theme_override_font_sizes/font_size = 15
+text = "WASD / Setas: Mover   |   E / Enter: Conversar   |   F1: Ocultar HUD"
+
+[node name="DialogueBox" type="Control" parent="HUDRoot"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -490.0
+offset_top = -232.0
+offset_right = 490.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+script = ExtResource("3_dialogue")
+
+[node name="BoxPanel" type="PanelContainer" parent="HUDRoot/DialogueBox"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 96.0
+offset_top = 34.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="HUDRoot/DialogueBox/BoxPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 126
+theme_override_constants/margin_top = 26
+theme_override_constants/margin_right = 44
+theme_override_constants/margin_bottom = 20
+
+[node name="TextLabel" type="Label" parent="HUDRoot/DialogueBox/BoxPanel/MarginContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.96, 0.97, 1.0, 1.0)
+theme_override_font_sizes/font_size = 24
+text = ""
+autowrap_mode = 3
+
+[node name="AdvanceIndicator" type="Label" parent="HUDRoot/DialogueBox/BoxPanel"]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(0.96, 0.80, 0.38, 1.0)
+theme_override_font_sizes/font_size = 22
+text = "▼  "
+
+[node name="PortraitFrame" type="PanelContainer" parent="HUDRoot/DialogueBox"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = -12.0
+offset_right = 208.0
+offset_bottom = 198.0
+mouse_filter = 2
+
+[node name="PortraitRect" type="TextureRect" parent="HUDRoot/DialogueBox/PortraitFrame"]
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NameplatePanel" type="PanelContainer" parent="HUDRoot/DialogueBox"]
+layout_mode = 0
+offset_left = 216.0
+offset_top = 12.0
+offset_right = 416.0
+offset_bottom = 48.0
+mouse_filter = 2
+
+[node name="SpeakerLabel" type="Label" parent="HUDRoot/DialogueBox/NameplatePanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.92, 0.72, 1.0)
+theme_override_font_sizes/font_size = 20
+text = "Rei Régulo"

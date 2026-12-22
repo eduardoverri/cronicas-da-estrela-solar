@@ -1,8 +1,11 @@
-# Crônicas da Estrada Solar — Guia de Produção HD-2D (32 PPU) e Prompts
+# Crônicas da Estrada Solar — Guia de Produção e Prompts
 
-> **Manual Operacional de Produção Artística**  
-> **Padrão Técnico Travado:** `32 PPU` (`32 px = 1 metro`) | Célula `64×64 px` | Pivô `Bottom-Center` | *Dual-Quad Shadow Rig*  
-> **Referências:** [Direção de Arte e Estilo](./01-direcao-de-arte-e-estilo.md) | [Pipeline de Arte 3D Retrô, Pixel Art & Shaders](../stack-tecnologica/02-pipeline-arte-retro-3d-e-shaders.md) | [Bíblia do Mundo e Personagens](../../historia/00-biblia-do-mundo-e-personagens.md)
+> [!IMPORTANT]
+> **Atualização de Direção Técnica (2D Full HD Ilustrado):** As especificações técnicas de `32 PPU`, células `64×64 px`, cenários 3D PBR/ORM e *Dual-Quad Shadow Rig* descritas nas Seções 1, 3 e 4 deste documento foram **substituídas** pela direção **2D Full HD Ilustrado (`1920×1080`)**, documentada em [docs/prototipo-2d-fullhd/porto-alvorada-arquitetura.md](../prototipo-2d-fullhd/porto-alvorada-arquitetura.md).
+> Permanecem **100% válidas** a **Seção 2 (Retratos de Diálogo Estilo *Samurai Champloo*)** e a **Seção 5 (Biblioteca de Prompts)** para conceitos, retratos e ilustrações 2D.
+
+> **Manual Operacional de Produção Artística (Referência Histórica HD-2D + Retratos Canônicos)**  
+> **Referências:** [Direção de Arte e Estilo](./01-direcao-de-arte-e-estilo.md) | [Arquitetura 2D Full HD](../prototipo-2d-fullhd/porto-alvorada-arquitetura.md) | [Bíblia do Mundo e Personagens](../../historia/00-biblia-do-mundo-e-personagens.md)
 
 ---
 

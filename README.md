@@ -1,2 +1,2 @@
 # cronicas-da-estrela-solar
-JRPG 2D Shounen em Pixel-Art Moderno
+JRPG 2D Full HD Ilustrado (Shounen / Solarpunk) na Godot 4

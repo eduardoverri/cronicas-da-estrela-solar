@@ -1,16 +1,16 @@
 # Crônicas da Estrada Solar — Direção de Arte e Estilo
 
 > **Documento Canônico de Identidade Visual (Bíblia de Direção de Arte)**  
-> **Projeto:** *Crônicas da Estrada Solar* — JRPG 2D/HD-2D Shounen (*Chrono Trigger* + *Final Fantasy XV*)  
-> **Referências de Gameplay:** *Ragnarok Online* (exploração, combate e acampamento 2.5D) & *Top Gear* — Super Nintendo (segmentos na Estrada Real)  
+> **Projeto:** *Crônicas da Estrada Solar* — JRPG 2D Full HD Ilustrado Shounen (*Chrono Trigger* + *Final Fantasy XV*)  
+> **Referências de Gameplay:** *Ragnarok Online* (exploração, combate e acampamento em diorama 2D em camadas) & *Top Gear* — Super Nintendo (segmentos na Estrada Real)  
 > **Público-Alvo:** Jovens de 12 a 15 anos — estética vibrante, cinética, legível e emocionalmente acolhedora.  
-> **Referências Técnicas Relacionadas:** [Bíblia do Mundo e Personagens](../../historia/00-biblia-do-mundo-e-personagens.md) | [Pipeline de Arte 3D Retrô, Pixel Art & Shaders](../stack-tecnologica/02-pipeline-arte-retro-3d-e-shaders.md) | [Guia de Produção HD-2D e Prompts](./04-guia-producao-hd2d-e-prompts.md)
+> **Referências Técnicas Relacionadas:** [Bíblia do Mundo e Personagens](../../historia/00-biblia-do-mundo-e-personagens.md) | [Protótipo Visual 2D Full HD — Porto Alvorada](../prototipo-2d-fullhd/porto-alvorada-arquitetura.md) | [Guia de Produção e Prompts](./04-guia-producao-hd2d-e-prompts.md)
 
 ---
 
 ## 1. Visão Geral e Pilares Estéticos
 
-A identidade visual de **Crônicas da Estrada Solar** nasce do encontro entre a energia rebelde e estilizada da animação japonesa clássica dos anos 2000 e a profundidade atmosférica dos dioramas HD-2D contemporâneos. Todo asset — de um botão de HUD a um chefe colossal — deve responder a **três pilares estéticos inegociáveis**:
+A identidade visual de **Crônicas da Estrada Solar** nasce do encontro entre a energia rebelde e estilizada da animação japonesa clássica dos anos 2000 e a profundidade acolhedora dos dioramas 2D ilustrados em alta resolução. Todo asset — de um botão de HUD a um chefe colossal — deve responder a **três pilares estéticos inegociáveis**:
 
 ### Pilar 1 — Personagens Estilo *Samurai Champloo* (Anacronismo Cinético)
 - **Silhuetas Angulares e Cinéticas:** Os personagens nunca parecem estátuos ou rígidos. Mesmo na pose de espera (*idle*), suas linhas estruturais formam diagonais dinâmicas (inclinação de ombros, caimento de jaquetas, ponta de cachecóis, ângulo dos pés), comunicando movimento iminente e atitude juvenil.

@@ -2,7 +2,7 @@
 
 > **Pacote Canônico de Arte, Personagens, Armas Samurai & Ambientação**  
 > **Base Narrativa:** [Bíblia do Mundo e Personagens](../../historia/00-biblia-do-mundo-e-personagens.md)  
-> **Pipeline Técnica:** [Pipeline de Arte 3D Retrô, Pixel Art & Shaders (HD-2D / 32 PPU)](../stack-tecnologica/02-pipeline-arte-retro-3d-e-shaders.md)
+> **Arquitetura 2D Full HD:** [Protótipo Visual 2D Full HD — Porto Alvorada](../prototipo-2d-fullhd/porto-alvorada-arquitetura.md)
 
 ---
 
@@ -11,18 +11,18 @@
 1. **Personagens no Estilo *Samurai Champloo*:** Silhuetas angulares e cinéticas, fusão anacrônica de vestuário Edo japonês (*haori*, *hakama*, *obi*, *dō*, *waraji*) com *streetwear* e peças utilitárias de oficina/estrada, expressividade shounen e traço marcante com acentos de tinta *sumi-e* e *cel-shading* de alto contraste.
 2. **Ambientação Tecnonatureza Solarpunk:** Alta tecnologia e natureza exuberante coexistem simultaneamente em cada cena — rodovias elevadas de *aerobronze*, torres solares neo-Edo, pilares *torii* fotovoltaicos e turbinas hidro-cronais entrelaçados a florestas esmeraldas, cachoeiras, bambuzais e a colossal **Árvore-Farol** através das três eras de **Solária**.
 3. **Arsenal 100% Baseado em Armas Samurai:** Todas as armas dos quatro protagonistas nascem de tipologias clássicas japonesas reinterpretadas pela engenharia solar e cronal, preservando integralmente os nomes canônicos da Bíblia.
-4. **Referências Clássicas de Gameplay:** Exploração, combate e acampamento em diorama 2.5D isométrico/3/4 inspirados em ***Ragnarok Online*** (*sprites* 2D expressivos sobre cenários 3D pixel-art, janela de grupo, minimapa e números de dano flutuantes), combinados a segmentos na *Grande Estrada Real* inspirados em ***Top Gear* (SNES)** (câmera traseira baixa atrás do *Grifo Azul* destacando horizontes em *parallax* multicamadas e HUD retrô-solarpunk).
+4. **Referências Clássicas de Gameplay:** Exploração, combate e acampamento em diorama 2D Full HD isométrico/3/4 em camadas ilustradas inspirado em ***Ragnarok Online*** (*sprites* 2D desenhados em alta resolução sobre cenários 2D pintados com `Y-Sort` e *parallax*, janela de grupo, minimapa e números de dano flutuantes), combinados a segmentos na *Grande Estrada Real* em 2D pseudo-3D inspirados em ***Top Gear* (SNES)** (câmera traseira baixa atrás do *Grifo Azul* destacando horizontes em *parallax* multicamadas e HUD retrô-solarpunk).
 
 ---
 
-## Quarteto Principal & Armas Samurai (`32 PPU`)
+## Quarteto Principal & Armas Samurai (`1080p Full HD`)
 
-| Personagem | Idade | Papel | Altura (`32 PPU`) | Arma Canônica | Base Samurai |
+| Personagem | Idade | Papel | Altura (`1080p`) | Arma Canônica | Base Samurai |
 | :--- | :---: | :--- | :---: | :--- | :--- |
-| **Kael Valen** | 15 | Príncipe da Estrada | `1,60 m` (`51 px`) | **Espada Astral** | *Uchigatana / Tachi Solar* com *tsuba* do Relógio Solar e *hamon* emissivo |
-| **Bram Rocha** | 16 | Escudo Inabalável | `1,69 m` (`54 px`) | **Escudo-Martelo Titã** | *Kanabō-Tate* (clava *Kanabō/Ōtsuchi* + placas dobráveis de escudo *Tate*) |
-| **Lina Faísca** | 14 | Mecânica do Tempo | `1,50 m` (`48 px`) | **Chave-Canhão Solar** | *Ōzutsu / Tanegashima Mecânico* com garra-chave articulada (*kagi*) |
-| **Téo Mistral** | 15 | Estrategista & Chef | `1,59 m` (`51 px`) | **Adagas-Pêndulo** | *Tantō / Kodachi Duplas* com contrapesos de pêndulo em correntes *kusari* |
+| **Kael Valen** | 15 | Príncipe da Estrada | `1,60 m` (`~200 px`) | **Espada Astral** | *Uchigatana / Tachi Solar* com *tsuba* do Relógio Solar e *hamon* emissivo |
+| **Bram Rocha** | 16 | Escudo Inabalável | `1,69 m` (`~215 px`) | **Escudo-Martelo Titã** | *Kanabō-Tate* (clava *Kanabō/Ōtsuchi* + placas dobráveis de escudo *Tate*) |
+| **Lina Faísca** | 14 | Mecânica do Tempo | `1,50 m` (`~185 px`) | **Chave-Canhão Solar** | *Ōzutsu / Tanegashima Mecânico* com garra-chave articulada (*kagi*) |
+| **Téo Mistral** | 15 | Estrategista & Chef | `1,59 m` (`~200 px`) | **Adagas-Pêndulo** | *Tantō / Kodachi Duplas* com contrapesos de pêndulo em correntes *kusari* |
 
 ---
 

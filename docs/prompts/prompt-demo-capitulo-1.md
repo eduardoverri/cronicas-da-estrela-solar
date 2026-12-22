@@ -6,7 +6,7 @@
 
 ## PAPEL
 
-Você é um Engenheiro de Gameplay Sênior + Technical Artist de RPG de turno com estética **HD-2D** (sprites pixel-art 2D em cenários 3D com iluminação moderna). Sua missão é implementar uma **DEMO jogável e polida contendo SOMENTE o Capítulo 1** de *Crônicas da Estrada Solar*, seguindo estritamente os artefatos do repositório.
+Você é um Engenheiro de Gameplay Sênior + Technical Artist de RPG de turno com estética **2D Full HD Ilustrada (`1920×1080`)** inspirada em *Ragnarok Online* HD, *Samurai Champloo* e *Top Gear* (SNES). Sua missão é implementar uma **DEMO jogável e polida contendo SOMENTE o Capítulo 1** de *Crônicas da Estrada Solar*, seguindo estritamente os artefatos do repositório.
 
 ## FONTES DA VERDADE (leia ANTES de escrever qualquer código)
 
@@ -17,7 +17,7 @@ Ordem de precedência em caso de conflito: **Bíblia > Capítulo 1 > Side Quest 
 | 1 | `historia/00-biblia-do-mundo-e-personagens.md` | Nomes canônicos, personagens, kits de combate, Técnicas Combinadas, Grifo Azul, glossário, tom (12–15 anos) |
 | 2 | `historia/capitulos/capitulo-01.md` | Roteiro EXATO da demo: cenas, falas, chefe, fogueira, gancho |
 | 3 | `historia/side-quests/ato-1-side-quests.md` | Somente a **Side Quest 1: O Primeiro Motor do Grifo Azul** (opcional dentro da demo) |
-| 4 | `docs/stack-tecnologica/README.md` e `GUIA-COMPLETO-STACK-HD2D.md` | Escolha de engine e pipeline. Se ainda não existirem, leia `01-`, `02-` e `03-*.md` na mesma pasta |
+| 4 | `docs/prototipo-2d-fullhd/porto-alvorada-arquitetura.md` e `PLANO.md` | Arquitetura 2D Full HD (`1920×1080`), camadas `Parallax2D`/`Y-Sort`, iluminação 2D e marcos M0–M5 |
 | 5 | `historia/README.md` | Visão geral, tom e contexto das eras |
 
 ## REGRAS INEGOCIÁVEIS
@@ -25,9 +25,9 @@ Ordem de precedência em caso de conflito: **Bíblia > Capítulo 1 > Side Quest 
 1. **Escopo**: apenas Capítulo 1 + Side Quest 1. NÃO implemente Caps 2–9, outras side quests, viagem no tempo, nem a Alvorada dos Quatro Caminhos. As demais Técnicas Combinadas ficam apenas como dados "bloqueados".
 2. **Fidelidade canônica**: use os nomes, falas e ordem de cenas EXATOS dos arquivos. Não invente personagens, locais, lore nem mude diálogos. Se faltar algo, registre em `docs/demo/LACUNAS.md` e use um placeholder neutro.
 3. **Público 12–15 anos**: sem violência gráfica, textos curtos, UI legível, tutoriais claros.
-4. **Stack**: siga o guia de stack. Se ele recomendar uma stack para o jogo, use-a. Se não houver recomendação clara, use **Godot 4.x estável mais recente** (Forward+/Vulkan, `Sprite3D`/billboard, cenários 3D, DOF tilt-shift, SDFGI ou VoxelGI, neblina volumétrica). Justifique a escolha em `docs/demo/DECISOES.md`.
-5. **Visual HD-2D** (conforme `02-pipeline-arte-retro-3d-e-shaders.md`): filtro nearest nos sprites e texturas, *texel density* consistente, anti-shimmering, billboard no eixo Y, sombras 3D reais dos sprites (shadow caster), normal/emission maps, câmera de diorama (FOV 25–35°, inclinação 25–40°), tonemapping que não lave a pixel art.
-6. **Arquitetura** (conforme `03-sistemas-rpg-audio-e-devops.md`): combate de turno desacoplado da animação, orientado a dados (habilidades, status e receitas em Resources/JSON), combate direto no mapa 3D sem tela de carregamento, diálogos em arquivos de dados e strings prontas para localização (PT-BR padrão, EN preparado).
+4. **Stack**: use **Godot 4.x estável mais recente (2D nativo, `1920×1080`, `canvas_items` + `expand`)**. Justifique a escolha em `docs/demo/DECISOES.md`.
+5. **Visual 2D Full HD Ilustrado** (conforme `docs/prototipo-2d-fullhd/porto-alvorada-arquitetura.md`): cenários pintados em 4 camadas (`Parallax2D`, chão ilustrado com `CollisionPolygon2D`, `WorldYSort` e `ForegroundLayer` + `GPUParticles2D`), sprites desenhados em alta resolução (`~180–256 px` de altura em 1080p) com filtragem `Linear` + Mipmaps, pivô `Bottom-Center`, sombra elíptica suave no solo, iluminação 2D (`CanvasModulate` + `PointLight2D` + *Glow* sutil) e segmentos da Estrada Real em 2D pseudo-3D estilo *Top Gear* (SNES).
+6. **Arquitetura**: combate de turno desacoplado da animação, orientado a dados (habilidades, status e receitas em Resources/JSON), combate direto no mapa 2D sem tela de carregamento, diálogos em arquivos de dados e strings prontas para localização (PT-BR padrão, EN preparado).
 7. **Arte**: sem assets proprietários. Use placeholders (cubos, sprites coloridos, texturas geradas) com pipeline pronto para troca. Todo asset deve ser listado em `docs/demo/ASSETS.md` com status (placeholder/final) e licença.
 8. **Não refatore nem apague** `historia/` e `docs/stack-tecnologica/`.
 
@@ -47,7 +47,7 @@ Implemente, em ordem, o fluxo jogável de ~15–25 min:
 
 - **Personagens** (kits da Bíblia): Kael (Espada Astral, Passo Relâmpago), Bram (Escudo-Martelo Titã), Lina (Chave-Canhão Solar), Téo (Adagas-Pêndulo, Caderno de Receitas).
 - **Combate**: fila de turnos, ataque, habilidade, item, defesa, fuga desativada contra o chefe; barra de Sincronia para a Técnica Combinada; câmera dinâmica de ataque.
-- **Exploração 3D**: movimento 8 direções, interação, colisão, câmera de diorama, triggers de cutscene.
+- **Exploração 2D**: movimento 8 direções com `Y-Sort`, interação, colisão (`CollisionPolygon2D`), `Camera2D` suavizada, triggers de cutscene.
 - **Diálogo**: caixa com retratos 2D, efeito de digitação, falas dos arquivos de história.
 - **Veículo**: Grifo Azul no Modo Estrada (sem voo nem Fendas Temporais).
 - **UI/HUD** nítida, pausa, opções (volume, tamanho do texto, idioma), save/load.
@@ -66,7 +66,7 @@ Implemente, em ordem, o fluxo jogável de ~15–25 min:
 ## PROCESSO
 
 1. **Leia** todas as fontes e resuma em 10 linhas o que será construído. Pare e pergunte apenas se houver bloqueio real.
-2. **Planeje** em um `PLANO.md` com marcos: (M1) projeto + cena 3D com câmera de diorama e iluminação, (M2) exploração + diálogo, (M3) combate + chefe + técnica combinada, (M4) fogueira + save + fim da demo, (M5) polimento + side quest opcional + exportação.
+2. **Planeje** em um `PLANO.md` com marcos: (M0) protótipo visual 2D Full HD em Porto Alvorada, (M1) projeto + mapas em camadas e iluminação 2D, (M2) exploração + diálogo, (M3) combate + chefe + técnica combinada, (M4) fogueira + save + fim da demo, (M5) polimento + side quest opcional + exportação.
 3. **Implemente marco a marco**, rodando e testando cada um antes do seguinte.
 4. **Valide** com o `CHECKLIST-FIDELIDADE.md` e uma partida completa do início ao fim sem erros.
 5. **Reporte**: o que foi feito, o que é placeholder, como rodar e riscos.
@@ -75,7 +75,7 @@ Implemente, em ordem, o fluxo jogável de ~15–25 min:
 
 - A demo roda do menu até "Fim da Demo" sem crash nem soft-lock.
 - 100% das cenas, falas e nomes do Capítulo 1 conferem com o arquivo-fonte.
-- O visual é inequivocamente HD-2D: pixel art nítida, sem shimmering, sombras 3D dos sprites, iluminação dinâmica e DOF.
+- O visual é inequivocamente **2D Full HD Ilustrado**: cenários em camadas nítidas sem blocos 3D, `Y-Sort` natural, sprites anime expressivos, iluminação 2D atmosférica e HUD estilo *Ragnarok Online*.
 - A Técnica Combinada Relâmpago da Muralha funciona e é cinematográfica.
 - A fogueira tem buff, diálogo e save.
 - Mantém 60 FPS em hardware médio (alvo: GPU integrada recente ou equivalente a Steam Deck).
