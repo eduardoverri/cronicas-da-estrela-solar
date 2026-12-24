@@ -3,9 +3,9 @@
 ## Resumo Executivo (10 Linhas)
 
 1. Construiremos uma demo jogável completa (~15–25 min) contendo **exclusivamente o Capítulo 1 (*Partida sob o Céu de Alvorada*)** e a **Side Quest 1 opcional (*O Primeiro Motor do Grifo Azul*)** de *Crônicas da Estrada Solar*.
-2. Utilizaremos **Godot Engine 4.x Stable (2D nativo, `1920×1080`)**, visando **60 FPS** em GPUs integradas modernas (Intel Iris Xe / Steam Deck) e visual fiel aos mockups em `docs/identidade-visual/assets/`.
-3. Toda a estética seguirá o padrão **2D Full HD Ilustrado**: cenários 2D pintados em **4 camadas de profundidade** (`Parallax2D`, chão ilustrado com `CollisionPolygon2D`, props e personagens em `Y-Sort`, e `foreground` com `GPUParticles2D`), inspirados em *Ragnarok Online* remasterizado em HD e traço anime/*Samurai Champloo*.
-4. Os personagens usarão sprites 2D desenhados em alta resolução (`~180–256 px` de altura em 1080p) com pivô `Bottom-Center`, sombra elíptica suave no solo e **animação híbrida** (*spritesheets* enxutos para heróis e NPCs; recortes articulados com `Skeleton2D`/`AnimationPlayer` para chefes grandes e o **Grifo Azul**), iluminação 2D (`CanvasModulate` + `PointLight2D` + *Glow* sutil) e segmentos da Estrada Real em **2D pseudo-3D** estilo *Top Gear* (SNES).
+2. Utilizaremos **Godot Engine 4.8 Stable (`GL Compatibility`, 2D/2.5D nativo, viewport `960×540` escalando `2×` inteiro para `1920×1080`)**, visando **60 FPS** em GPUs integradas modernas (Intel Iris Xe / Steam Deck) e visual fiel à stack documentada em [docs/stack-ragnarok-2d/README.md](./docs/stack-ragnarok-2d/README.md).
+3. Toda a estética seguirá o padrão ***Ragnarok Online* 2D/2.5D com traço anime/*Samurai Champloo***: cenários 2D pintados com 100% arte real (`CollisionPolygon2D`, `Y-Sort`, travessas superiores em `_overhead_layer`, pétalas físicas e 8 shaders reativos).
+4. Os personagens usarão sprites `128×128` e tiras de movimento `512×128` (`4 frames`: `Idle | WalkA | WalkB | Run`) com pivô `Bottom-Center`, sombra dupla (elipse + silhueta 2.5D / radial 360° à noite), balão flutuante estilo RO, iluminação noturna em passo único (`ro_night_atmosphere`) e segmentos da Estrada Real em **2D pseudo-3D** estilo *Top Gear* (`mode7_road` + `seamless_horizon`).
 5. **Menu Inicial**: tela de título 2D ilustrada com logo caligráfico *sumi-e*, *Novo Jogo*, *Continuar*, *Opções* (volumes, tamanho de texto 100%/125%/150%, idioma PT-BR/EN, qualidade gráfica) e *Sair*.
 6. **Cenas 1 e 2**: despedida do **Rei Régulo** em **Porto Alvorada** com entrega do **Relógio de Bolso Solar**, exploração livre 8 direções, trecho na **Rodovia Costeira do Sol** com pane do motor e minigame cooperativo de **empurrar o Grifo Azul** até a **Oficina do Mestre Dario**, e cutscene do ataque do **Império de Cinza** rachando o céu com a mensagem de rádio do rei.
 7. **Cena 3 (Combate & Chefe)**: batalha de turno *seamless* direto no mapa 2D do **Viaduto Costeiro** (sem tela de carregamento e com fuga bloqueada) contra o **Blindado Imperial MK-I** (voz da **Capitã Nyx**), núcleo matemático desacoplado da apresentação e clímax cinematográfico com a Técnica Combinada **Relâmpago da Muralha (Kael + Bram)**.
@@ -17,12 +17,11 @@
 
 ## Marcos de Execução
 
-### Marco 0 (M0) — Protótipo Visual 2D Full HD: Porto Alvorada *(Gate de Aprovação Visual)*
-- Implementação de **1 cena jogável completa de validação visual** baseada diretamente no mockup [06-gameplay-cap01-porto-alvorada-ragnarok.png](./docs/identidade-visual/assets/06-gameplay-cap01-porto-alvorada-ragnarok.png) e especificada em [docs/prototipo-2d-fullhd/porto-alvorada-arquitetura.md](./docs/prototipo-2d-fullhd/porto-alvorada-arquitetura.md).
-- Composição 2D em 4 camadas (`Parallax2D` de céu/mar/cachoeira, chão ilustrado com `CollisionPolygon2D`, `WorldYSort` com *torii*, mureta, **Grifo Azul**, **Rei Régulo** e quarteto, e `ForegroundLayer` com galhos de cerejeira e `GPUParticles2D` de pétalas).
-- **Kael** controlável em 8 direções com sprite 2D Full HD (`Bottom-Center`), sombra elíptica suave e `Camera2D` suavizada.
-- **HUD estilo *Ragnarok Online*** (janela do grupo no topo esquerdo, minimapa no topo direito) e caixa de diálogo anime na base com retrato 3/4 de **Rei Régulo**.
-- **Validação M0 (Obrigatória):** execução no PC do usuário para aprovação direta do resultado visual antes de iniciar M1–M5.
+### Marco 0 (M0) — Protótipo Visual *Ragnarok Online* 2D/2.5D: Porto Alvorada + Estrada Mode 7 `[CONCLUÍDO E APROVADO — 2026-12-23]`
+- Implementação jogável validada em `game/` (`PortoAlvorada.tscn` + `Mode7RoadTest.tscn`) e documentada oficialmente em [docs/stack-ragnarok-2d/README.md](./docs/stack-ragnarok-2d/README.md).
+- Cenário pintado em 100% arte real com `Y-Sort`, Torii Solar fatiado em camadas, `24` pétalas físicas no piso, `CollisionPolygon2D` isométrico, Kael + Bram/Lina/Téo em fila (*caterpillar*) com tiras 4-frames (`Idle | WalkA | WalkB | Run`) e sombra dupla 2.5D.
+- Balão flutuante estilo *Ragnarok Online* (`FloatingSpeechBubble`) com `!` contextual e anel dourado no piso, modo noturno da fogueira (`F2`) com sombras radiais 360° e Rodovia Costeira Mode 7 (`F3`) com Turbo (`Shift`) e horizonte contínuo.
+- **Validação M0 (Concluída):** `22 passed, 0 failed` em `game/tests/verify_m0.gd` e executável Windows validado em [build/windows/CronicasDaEstradaSolar_Demo.exe](./build/windows/CronicasDaEstradaSolar_Demo.exe).
 
 ### Marco 1 (M1) — Base do Projeto 2D Full HD, Sistema de Mapas em Camadas e Atmosfera
 - Estrutura modular por feature em `game/` (`core/`, `data/`, `entities/`, `systems/`, `scenes/`, `ui/`, `assets/`, `tests/`).

@@ -25,7 +25,7 @@ Este arquivo fornece o contexto permanente do projeto para qualquer conversa ini
   - **Bram:** *Escudo-Martelo Titã* (*Kanabō-Tate*)
   - **Lina:** *Chave-Canhão Solar* (*Ōzutsu-Tanegashima Mecânico*)
   - **Téo:** *Adagas-Pêndulo* (*Tantō-Kodachi Duplas com Kusari-Pêndulo*)
-- **Padrão 2D Full HD Ilustrado:** resolução base `1920×1080` (`canvas_items` + `expand`), cenários 2D pintados em 4 camadas de profundidade (`Parallax2D`, chão ilustrado com `CollisionPolygon2D`, props e personagens em `Y-Sort`, `foreground` + `GPUParticles2D`), sprites 2D Full HD (`~180–256 px` de altura em 1080p) com traço *sumi-e*/*cel-shading* e pivô `Bottom-Center`, sombra elíptica suave no solo, iluminação 2D atmosférica (`CanvasModulate` + `PointLight2D` + *Glow* sutil), e segmentos da Estrada Real em 2D pseudo-3D estilo *Top Gear* (SNES).
+- **Padrão Oficial *Ragnarok Online* 2D/2.5D (Aprovado no Marco 0):** viewport base `960×540` (`viewport` + `keep`, filtro `Nearest`, *pixel snap* 2D) escalando `2×` inteiro para `1920×1080`, cenários 2D pintados com arte real e `CollisionPolygon2D`, personagens em tiras `512×128` (`4 frames`, célula `128×128`, pivô `Bottom-Center`) em `Y-Sort`, sombra dupla (elipse + silhueta 2.5D / radial 360° na fogueira), 8 shaders reativos (`ro_night_atmosphere`, `painted_ocean_alive`, `foliage_wind_sway`, etc.), balão flutuante estilo RO e segmentos da Estrada Real em 2D pseudo-3D estilo *Top Gear* (`mode7_road` + `seamless_horizon`). Detalhes completos em [docs/stack-ragnarok-2d/README.md](./docs/stack-ragnarok-2d/README.md).
 
 ---
 
@@ -38,8 +38,8 @@ Este arquivo fornece o contexto permanente do projeto para qualquer conversa ini
 
 ## Stack Técnica (Demo / Implementação)
 
-- **Engine:** **Godot Engine 4.x Stable (2D nativo)**, visando **60 FPS** em GPUs integradas (Intel Iris Xe / Steam Deck).
-- **Arquitetura:** núcleo de combate CTB determinístico 100% desacoplado dos nós de apresentação **2D**, dados em JSON localizáveis (`pt_BR` / `en`) e batalhas *seamless* diretamente no mapa **2D**.
+- **Engine:** **Godot Engine 4.8 Stable (`GL Compatibility`, 2D/2.5D nativo)**, visando **60 FPS** em GPUs integradas (Intel Iris Xe / Steam Deck).
+- **Arquitetura:** núcleo de combate CTB determinístico desacoplado dos nós de apresentação **2.5D**, dados em JSON localizáveis (`pt_BR` / `en`), batalhas *seamless* no mapa e renderização validada em [docs/stack-ragnarok-2d/01-arquitetura-tecnica-e-renderizacao.md](./docs/stack-ragnarok-2d/01-arquitetura-tecnica-e-renderizacao.md).
 
 ---
 
@@ -52,11 +52,16 @@ Este arquivo fornece o contexto permanente do projeto para qualquer conversa ini
   - [historia/HISTORIA-COMPLETA.md](./historia/HISTORIA-COMPLETA.md) — Edição contínua (9 capítulos + 9 side quests)
 - **Identidade Visual:**
   - [docs/identidade-visual/README.md](./docs/identidade-visual/README.md) — Guias e 10 concept arts e mockups em `docs/identidade-visual/assets/`
-- **Protótipo 2D Full HD & Demo:**
-  - [docs/prototipo-2d-fullhd/porto-alvorada-arquitetura.md](./docs/prototipo-2d-fullhd/porto-alvorada-arquitetura.md) — Arquitetura e lista de assets do Protótipo Visual 2D Full HD (Porto Alvorada)
+- **Stack Técnica Oficial (*Ragnarok Online* 2D/2.5D):**
+  - [docs/stack-ragnarok-2d/README.md](./docs/stack-ragnarok-2d/README.md) — Visão geral, decisões arquiteturais (`D-001`–`D-006`) e comandos oficiais
+  - [docs/stack-ragnarok-2d/01-arquitetura-tecnica-e-renderizacao.md](./docs/stack-ragnarok-2d/01-arquitetura-tecnica-e-renderizacao.md) — Camadas 2.5D, 8 shaders e parâmetros validados
+  - [docs/stack-ragnarok-2d/02-guia-de-cenas-da-demo.md](./docs/stack-ragnarok-2d/02-guia-de-cenas-da-demo.md) — Mapeamento das 9 cenas da Demo
+  - [docs/stack-ragnarok-2d/03-pipeline-de-assets-e-integracao-visual.md](./docs/stack-ragnarok-2d/03-pipeline-de-assets-e-integracao-visual.md) — Pipeline de assets reais e integração estático × movimento
+  - [docs/sprites-ragnarok/GUIA-SPRITES-RAGNAROK.md](./docs/sprites-ragnarok/GUIA-SPRITES-RAGNAROK.md) — Especificação de sprites `128×128` estilo *Ragnarok Online*
+- **Plano & Prompts da Demo:**
   - [docs/prompts/prompt-demo-capitulo-1.md](./docs/prompts/prompt-demo-capitulo-1.md) — Prompt mestre da Demo do Capítulo 1
-  - [PLANO.md](./PLANO.md) — Plano de execução por marcos (M0–M5)
-  - *(Nota: as especificações anteriores de HD-2D 3D em `docs/stack-tecnologica/` e `docs/demo/` são legado do workspace anterior e não fazem parte da direção 2D Full HD atual.)*
+  - [PLANO.md](./PLANO.md) — Plano de execução por marcos (`M0` concluído e aprovado; `M1`–`M5`)
+  - *(Nota: as especificações anteriores em `docs/stack-tecnologica/`, `docs/demo/` e `docs/prototipo-2d-fullhd/` são legado anterior à aprovação da stack Ragnarok 2D/2.5D.)*
 
 ---
 
@@ -69,7 +74,7 @@ O histórico completo das 4 conversas originais conduzidas no workspace anterior
 3. [03-analise-psicologica-personagens.md](./docs/contexto-chats/03-analise-psicologica-personagens.md)
 4. [04-implementacao-demo-capitulo-1.md](./docs/contexto-chats/04-implementacao-demo-capitulo-1.md)
 
-> **Nota sobre código e build:** Os arquivos de código-fonte Godot (`game/`) e o executável Windows (`build/windows/CronicasDaEstradaSolar_Demo.exe`) da Demo do Capítulo 1 continuam no workspace anterior (`C:\Users\eduar\OneDrive\git\2d-rpg-shounen-game`), caso precisem ser consultados ou copiados para cá posteriormente.
+> **Código e Build Atuais (Marco 0):** O projeto Godot 4.8 da Demo M0 está ativo neste workspace em [game/project.godot](./game/project.godot), com executável Windows validado em [build/windows/CronicasDaEstradaSolar_Demo.exe](./build/windows/CronicasDaEstradaSolar_Demo.exe).
 
 ---
 

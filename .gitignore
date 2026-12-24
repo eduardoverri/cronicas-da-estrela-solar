@@ -4,8 +4,11 @@ game/.godot/
 *.import
 export_presets.cfg.bak
 
-# Builds & exported binaries (keep source clean; export output in build/)
-build/
+# Builds & exported binaries (track demo Windows .exe via Git LFS; ignore other build outputs)
+build/*
+!build/windows/
+build/windows/*
+!build/windows/*.exe
 *.pck
 
 # Local tools & OS caches
